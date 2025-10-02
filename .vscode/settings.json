@@ -1,0 +1,10 @@
+{
+  "editor.tabSize": 2, // タブ幅を2に設定
+  "editor.insertSpaces": true, // タブの代わりにスペースを挿入
+  "editor.formatOnSave": true, // 保存時に自動整形
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always" // ESLint の自動修正を適用
+  },
+  "eslint.validate": ["javascript", "javascriptreact"], // ESLintを有効にする言語
+  "prettier.requireConfig": true // プロジェクトの prettier 設定を優先
+}
