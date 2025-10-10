@@ -1,0 +1,29 @@
+name: Deploy via SFTP/SSH
+
+on:
+  push:
+    branches:
+      - main # mainブランチへのプッシュをトリガーにする
+
+jobs:
+  sftp_deployment:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      #  方法B：ローカルのファイルをSFTP（SCP）で転送（最も一般的な方法）
+      - name: Deploy files via SCP (SFTP)
+        uses: appleboy/scp-action@v0.1.7 # SFTP/SCPに対応したアクション
+        with:
+          host: ${{ secrets.SFTP_HOST }}
+          username: ${{ secrets.SFTP_USERNAME }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: ${{ secrets.SFTP_PORT }}
+          # 転送対象のファイル/ディレクトリ (例: リポジトリ全体)
+          source: '.'
+          # サーバー上のデプロイ先ディレクトリ
+          target: '/opt/bitnami/nginx/html/legacy'
+          # アップロードから除外するファイル/ディレクトリ
+          # .git/は必ず除外する。node_modules/なども必要に応じて
+          exclude: '.git, .github, node_modules, .vscode, README.md, .gitignore, .prettierrc, .eslint.config.js, package.json, package-lock.json, pnpm-lock.yaml, .prototools, gulpfile.js'
