@@ -22,6 +22,7 @@ module.exports = [
       ecmaVersion: 'latest',
       sourceType: 'module',
       globals: {
+        ...globals.browser, // ブラウザのグローバル変数を許可consoleとかエラーにならなくなる
         require: 'readonly', // Node の require を許可
         module: 'readonly', // Node の module を許可
         __dirname: 'readonly', // Node の __dirname を許可
