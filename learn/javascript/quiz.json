@@ -1,0 +1,53 @@
+{
+  "level1": {
+    "step1": {
+      "word": "get",
+      "choices": ["取得する", "与える", "追加する"],
+      "answer": "取得する"
+    },
+    "step2": {
+      "word": "add",
+      "choices": ["除外する", "追加する", "反映する"],
+      "answer": "追加する"
+    },
+    "step3": {
+      "word": "remove",
+      "choices": ["削除する", "更新する", "取得する"],
+      "answer": "削除する"
+    }
+  },
+  "level2": {
+    "step1": {
+      "word": "update",
+      "choices": ["更新する", "取得する", "削除する"],
+      "answer": "更新する"
+    },
+    "step2": {
+      "word": "fetch",
+      "choices": ["取得する", "追加する", "削除する"],
+      "answer": "取得する"
+    },
+    "step3": {
+      "word": "set",
+      "choices": ["設定する", "取得する", "削除する"],
+      "answer": "設定する"
+    }
+  },
+  "level3": {
+    "step1": {
+      "word": "insert",
+      "choices": ["挿入する", "削除する", "更新する"],
+      "answer": "挿入する"
+    },
+    "step2": {
+      "word": "replace",
+      "choices": ["置き換える", "取得する", "追加する"],
+      "answer": "置き換える"
+    },
+    "step3": {
+      "word": "clear",
+      "choices": ["クリアする", "設定する", "取得する"],
+      "answer": "クリアする"
+    }
+  }
+}
