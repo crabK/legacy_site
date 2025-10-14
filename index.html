@@ -4,15 +4,49 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ひそり</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/normalize.css" />
+    <link rel="stylesheet" href="/assets/css/style.css" />
   </head>
   <body>
-    <header></header>
-    <main>
-      <h1>ひそり</h1>
-      <ul>
-        <li><a href="/learn/javascript/">javascript</a></li>
-      </ul>
+    <header class="header">
+      <h1 class="header__title font-ubuntu">
+        <a href="/"><span>Hisori</span></a>
+      </h1>
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-controls="main-nav"
+        aria-expanded="false"
+        aria-label="メニューを開く"
+      >
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+      <nav class="hamburger__nav" id="main-nav">
+        <ul class="hamburger__nav-list">
+          <li class="hamburger__nav-item"><a href="#">link1</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <div class="main__box">
+        <h2>ひそり</h2>
+      </div>
     </main>
-    <footer></footer>
+    <footer class="footer">
+      <nav>
+        <ul>
+          <li><a href="/learn/javascript/">step up js</a></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="/assets/js/script.js"></script>
   </body>
 </html>
